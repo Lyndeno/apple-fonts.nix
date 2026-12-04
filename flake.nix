@@ -182,10 +182,10 @@
       system: let
         pkgs = inputs.nixpkgs.legacyPackages.${system};
       in
-        # All packages except individual fonts become checks; Hydra still builds
-        # every font as a dependency of its family. The ci-specific entries
-        # override the package versions with proper check derivations.
-        builtins.removeAttrs self.packages.${system} (builtins.attrNames (makeFontPackages pkgs).fonts)
+        # All packages become checks so Hydra builds every font and family.
+        # The ci-specific entries override the package versions with
+        # proper check derivations.
+        self.packages.${system}
         // {
           hydra-spec = ci.lib.mkHydraCheck {
             inherit pkgs;
