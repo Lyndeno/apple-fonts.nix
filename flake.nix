@@ -175,6 +175,8 @@
             inherit pkgs;
             projectName = "apple-fonts";
             checks = self.hydraJobs;
+            match = ["author=Lyndeno" "head=update/flake-update"];
+            ruleName = "Automatically merge flake updates";
           };
         }
     );

@@ -3,7 +3,8 @@ pull_request_rules:
     merge:
       method: merge
   conditions:
-  - author=dependabot[bot]
+  - author=Lyndeno
+  - head=update/flake-update
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.fonts-lock
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.fonts-lock-check
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.hydra-spec
@@ -377,4 +378,4 @@ pull_request_rules:
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.sf-pro-variable-regular-italic
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.sf-pro-variable-regular-italic-nerd
   - check-success*=ci/hydra:apple-fonts:*:x86_64-linux.sf-pro-variable-regular-nerd
-  name: Automatically merge dependabot updates
+  name: Automatically merge flake updates
