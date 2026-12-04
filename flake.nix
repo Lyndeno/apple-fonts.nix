@@ -118,6 +118,7 @@
       in
         makeFontPackages pkgs.callPackage
         // {
+          fonts-lock = pkgs.callPackage ./fontLock.nix {inherit fontDefs;};
           hydra-spec = ci.lib.mkHydraSpec {
             inherit pkgs;
             owner = "Lyndeno";
@@ -149,6 +150,14 @@
             mergifyPackage = self.packages.${system}.mergify;
             mergifyFile = ./.mergify.yml;
           };
+          fonts-lock-check = pkgs.runCommand "fonts-lock-check" {} ''
+            if ! ${pkgs.diffutils}/bin/diff -q ${self.packages.${system}.fonts-lock} ${./fonts.lock.json}; then
+              echo "fonts.lock.json is out of date, run:"
+              echo "  nix build .#fonts-lock && install -m644 result fonts.lock.json"
+              exit 1
+            fi
+            touch $out
+          '';
         }
     );
 
