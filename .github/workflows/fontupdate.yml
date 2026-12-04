@@ -21,6 +21,11 @@ jobs:
             extra-platforms = aarch64-linux arm-linux
       - name: Update Nix Flake Inputs
         run: nix flake update sf-pro sf-compact sf-mono sf-arabic sf-armenian sf-georgian sf-hebrew ny
+      - name: Regenerate Font Lock
+        run: |
+          nix build .#fonts-lock && install -m644 result fonts.lock.json
+          nix build .#mergify && install -m644 result .mergify.yml
+          rm result
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8.1.0
         with:

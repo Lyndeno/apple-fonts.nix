@@ -32,11 +32,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1779849193,
-        "narHash": "sha256-Bc80n+fA3NtxqYHWcdb1XFuYLaV+yX2xnvDRnwAv4ak=",
+        "lastModified": 1796407049,
+        "narHash": "sha256-Y01Hk84JDJoaLrTg0B+Ur/88HCsOy8ucCJ/r63LnyHY=",
         "owner": "Lyndeno",
         "repo": "ci",
-        "rev": "38cfa6f01bdaf91bc4ce44176b322bab2bb208a0",
+        "rev": "c57d308b0ddbf30a7434d733bc9625ba22017075",
         "type": "github"
       },
       "original": {

@@ -1,0 +1,759 @@
+{
+  "ny": {
+    "new-york-extra-large": {
+      "family": "New York Extra Large",
+      "fonts": {
+        "new-york-extra-large-black": {
+          "file": "NewYorkExtraLarge-Black.otf",
+          "hash": "sha256-jWguhJLAXgjmdEItlClESbiuSH7y0/p9Ns45eXb6DHg="
+        },
+        "new-york-extra-large-black-italic": {
+          "file": "NewYorkExtraLarge-BlackItalic.otf",
+          "hash": "sha256-3z286u/co/sRiNQIAtAscph+iIOV+JK9OTzpTz/lJVQ="
+        },
+        "new-york-extra-large-bold": {
+          "file": "NewYorkExtraLarge-Bold.otf",
+          "hash": "sha256-PMKkwtsqz/5yYD4hKsH/NZTlfWp8HGlzOTx9e8Qgwz0="
+        },
+        "new-york-extra-large-bold-italic": {
+          "file": "NewYorkExtraLarge-BoldItalic.otf",
+          "hash": "sha256-UYNz5ewqHdcoxfxBAh102vVAnPrWH4e3gEm1wI6EQEg="
+        },
+        "new-york-extra-large-heavy": {
+          "file": "NewYorkExtraLarge-Heavy.otf",
+          "hash": "sha256-kn8YLNPRT+J8NZgIp25BitVNBRZqRrrnNIQhz0q6ceg="
+        },
+        "new-york-extra-large-heavy-italic": {
+          "file": "NewYorkExtraLarge-HeavyItalic.otf",
+          "hash": "sha256-kOUa+CIyGHLykmj4SldQrn57TuGyDutHfTiO/7faRiM="
+        },
+        "new-york-extra-large-medium": {
+          "file": "NewYorkExtraLarge-Medium.otf",
+          "hash": "sha256-cSqMCE1xMoeIXM13++Lxw8t+5bKkrskeWk7BrNS+oEw="
+        },
+        "new-york-extra-large-medium-italic": {
+          "file": "NewYorkExtraLarge-MediumItalic.otf",
+          "hash": "sha256-wfzph10PhI4vCFL9U0uZgk23QFYknlvl/IDFSGJX0no="
+        },
+        "new-york-extra-large-regular": {
+          "file": "NewYorkExtraLarge-Regular.otf",
+          "hash": "sha256-lKIT059sUuKCNSorcP/+/XvIk7veMdQdiG8Hy+L6Ytc="
+        },
+        "new-york-extra-large-regular-italic": {
+          "file": "NewYorkExtraLarge-RegularItalic.otf",
+          "hash": "sha256-3Gb7lHNvVzT4f7nK3HP43D5/cb/up4dIBCKFaxmhnGc="
+        },
+        "new-york-extra-large-semibold": {
+          "file": "NewYorkExtraLarge-Semibold.otf",
+          "hash": "sha256-+x+S44+8NnJl8bN3sotgHZ6TmOVit/MsjQiiJoRZeMo="
+        },
+        "new-york-extra-large-semibold-italic": {
+          "file": "NewYorkExtraLarge-SemiboldItalic.otf",
+          "hash": "sha256-1k9WcGoNl9DuX90yMXtFIp5cv9sEby0Z2EmeYUoCjIs="
+        }
+      }
+    },
+    "new-york-large": {
+      "family": "New York Large",
+      "fonts": {
+        "new-york-large-black": {
+          "file": "NewYorkLarge-Black.otf",
+          "hash": "sha256-CElVIWaGFycsUloQLPGbVhpMg0eDYwlkSjjpnLQh6gk="
+        },
+        "new-york-large-black-italic": {
+          "file": "NewYorkLarge-BlackItalic.otf",
+          "hash": "sha256-cSPFriIhC8QH21ACqRcn77Kbae1lQtH47/uVdlQeUAs="
+        },
+        "new-york-large-bold": {
+          "file": "NewYorkLarge-Bold.otf",
+          "hash": "sha256-tR/0yevuRaaq8GLBkp7tpUprspNfbJYLuYOLkAR0Qrg="
+        },
+        "new-york-large-bold-italic": {
+          "file": "NewYorkLarge-BoldItalic.otf",
+          "hash": "sha256-3/4Oh7p47W/c4h00sg3dpcK1uK4Dr0CM9jBkTq7tyb4="
+        },
+        "new-york-large-heavy": {
+          "file": "NewYorkLarge-Heavy.otf",
+          "hash": "sha256-be9RxXbNBMLALDhquEIguvYYn2xxAmE9CiqyK0tAILY="
+        },
+        "new-york-large-heavy-italic": {
+          "file": "NewYorkLarge-HeavyItalic.otf",
+          "hash": "sha256-7ej1yU07tHqbKDLhRvXtN7FpZDqb34ZtdNfy9IAUeqQ="
+        },
+        "new-york-large-medium": {
+          "file": "NewYorkLarge-Medium.otf",
+          "hash": "sha256-s0AyisTk/KYSnBgQNrHQma6yoAHtr2R3b0tkT9NIjIM="
+        },
+        "new-york-large-medium-italic": {
+          "file": "NewYorkLarge-MediumItalic.otf",
+          "hash": "sha256-PH98hyEUdAjDvT4l4sWm41ACeaG3on97pRNY5j2TN5s="
+        },
+        "new-york-large-regular": {
+          "file": "NewYorkLarge-Regular.otf",
+          "hash": "sha256-wR9ogO9l0aDOoTT6vJiKNwtv4vHvvHawBrd/XAb8xII="
+        },
+        "new-york-large-regular-italic": {
+          "file": "NewYorkLarge-RegularItalic.otf",
+          "hash": "sha256-VjWGHw7FGRRDtg9XvxzcDRS1jbsRfiU9T1wGABt7vmE="
+        },
+        "new-york-large-semibold": {
+          "file": "NewYorkLarge-Semibold.otf",
+          "hash": "sha256-et5yi79JXQewqtir2/JQDS4cJCV6EfoAsgjBXlT0M/A="
+        },
+        "new-york-large-semibold-italic": {
+          "file": "NewYorkLarge-SemiboldItalic.otf",
+          "hash": "sha256-ACVRVP6JyAhwJl+mSsdSlYywvops9IWH5EW70f1k2sc="
+        }
+      }
+    },
+    "new-york-medium": {
+      "family": "New York Medium",
+      "fonts": {
+        "new-york-medium-black": {
+          "file": "NewYorkMedium-Black.otf",
+          "hash": "sha256-iox8JBrfo4CQK1CLynUtd0mZSd8Oa1SMAF6WeSuVYXg="
+        },
+        "new-york-medium-black-italic": {
+          "file": "NewYorkMedium-BlackItalic.otf",
+          "hash": "sha256-9rttm46SlcB7WTeQPZlMwuzcPMJaQzgSR1xCe0MMeNw="
+        },
+        "new-york-medium-bold": {
+          "file": "NewYorkMedium-Bold.otf",
+          "hash": "sha256-si1eHbIW3zZbUdQbUtvwAlXj8omq3M5TfqWvsySKCAE="
+        },
+        "new-york-medium-bold-italic": {
+          "file": "NewYorkMedium-BoldItalic.otf",
+          "hash": "sha256-lHd6ztXLduHwNfg7tVflJ5v28ZN14YnT+BD1ba+Qlc8="
+        },
+        "new-york-medium-heavy": {
+          "file": "NewYorkMedium-Heavy.otf",
+          "hash": "sha256-F4rgfn2+OiN0i+d0COo9G9O8lda8xtchsbSzjHCdw6w="
+        },
+        "new-york-medium-heavy-italic": {
+          "file": "NewYorkMedium-HeavyItalic.otf",
+          "hash": "sha256-BBuo9NbRpuyt73PpOtMdUYcewgdr94/r8cSCEGjyVnI="
+        },
+        "new-york-medium-medium": {
+          "file": "NewYorkMedium-Medium.otf",
+          "hash": "sha256-9zfmG5LMk4iKwOF+SmbZaoEmVJKcYFv0C00igdZZi9w="
+        },
+        "new-york-medium-medium-italic": {
+          "file": "NewYorkMedium-MediumItalic.otf",
+          "hash": "sha256-Jg8ZZUr/eWPkmEJbg6QxK/dkKUIUog9LHg/rTBUT9IY="
+        },
+        "new-york-medium-regular": {
+          "file": "NewYorkMedium-Regular.otf",
+          "hash": "sha256-WExWxZ/3GcVKWAA6XxDpun4YFlTOJZZ4jpfiNPw/jA8="
+        },
+        "new-york-medium-regular-italic": {
+          "file": "NewYorkMedium-RegularItalic.otf",
+          "hash": "sha256-vczghLxW8mNpWme00xR9mDbx5ycQ3r6sGEkjMyZ6CpY="
+        },
+        "new-york-medium-semibold": {
+          "file": "NewYorkMedium-Semibold.otf",
+          "hash": "sha256-4s1TnBpcXBuc0rHNqFvY/iPf6rWc0rxQ4JVEpCpady4="
+        },
+        "new-york-medium-semibold-italic": {
+          "file": "NewYorkMedium-SemiboldItalic.otf",
+          "hash": "sha256-fXM6HydGVEf9CmzGwGPs3Wl6l939gH3VybjOQBoIOgA="
+        }
+      }
+    },
+    "new-york-small": {
+      "family": "New York Small",
+      "fonts": {
+        "new-york-small-black": {
+          "file": "NewYorkSmall-Black.otf",
+          "hash": "sha256-8w9Q93KeNmDPID+JWjenV4L0CTAy7NrBwcLaWe6BjFk="
+        },
+        "new-york-small-black-italic": {
+          "file": "NewYorkSmall-BlackItalic.otf",
+          "hash": "sha256-kyEzNt44arOVv/6uZ+HiuVF3T0z42L823oSYHjptg48="
+        },
+        "new-york-small-bold": {
+          "file": "NewYorkSmall-Bold.otf",
+          "hash": "sha256-VLbXf1GC6FX/ecuGMCJK9JHdYMDU3l6FP44ZwmaKjQM="
+        },
+        "new-york-small-bold-italic": {
+          "file": "NewYorkSmall-BoldItalic.otf",
+          "hash": "sha256-3fCqt/14p3pWMy5SvOFsjwBvELsNAGjOS2go4hNpy9w="
+        },
+        "new-york-small-heavy": {
+          "file": "NewYorkSmall-Heavy.otf",
+          "hash": "sha256-TPQskNOSGmXCssA3Z2TAp1ET63WDfej4TjmZcCOQnTY="
+        },
+        "new-york-small-heavy-italic": {
+          "file": "NewYorkSmall-HeavyItalic.otf",
+          "hash": "sha256-T+yASumgNQVG/a7uV2uYBTItdI+iMDcbb4mklLcwpT0="
+        },
+        "new-york-small-medium": {
+          "file": "NewYorkSmall-Medium.otf",
+          "hash": "sha256-1nLUZA/0H5OIDzUMhijKs3y2b2HqPGWZzXKK7Uoh1Xs="
+        },
+        "new-york-small-medium-italic": {
+          "file": "NewYorkSmall-MediumItalic.otf",
+          "hash": "sha256-8FwipWtRk9QdMmP9AjmEIhMeoxo5UUIJgjfp3X4kz/g="
+        },
+        "new-york-small-regular": {
+          "file": "NewYorkSmall-Regular.otf",
+          "hash": "sha256-qbecKtLSi6RKyCoXm4xtVE4ou5SJNhwer3D1tdxObqU="
+        },
+        "new-york-small-regular-italic": {
+          "file": "NewYorkSmall-RegularItalic.otf",
+          "hash": "sha256-rgILMYDEWmFhNl/ffa9Opqrw5bBqGrxGRTsPyJEzd0Y="
+        },
+        "new-york-small-semibold": {
+          "file": "NewYorkSmall-Semibold.otf",
+          "hash": "sha256-DhQZfz0tz9wHY5urPbav1uvEsQPkaBV7dZF9xwDqsfk="
+        },
+        "new-york-small-semibold-italic": {
+          "file": "NewYorkSmall-SemiboldItalic.otf",
+          "hash": "sha256-KaWSOFCaKg5ln9kTkw9eJ2+n16ZkaLwtsO31qhKrv8I="
+        }
+      }
+    },
+    "new-york-variable": {
+      "family": "New York",
+      "fonts": {
+        "new-york-variable-regular": {
+          "file": "NewYork.ttf",
+          "hash": "sha256-Q2zZ2annvyeyJA7RP4BHJWVO5d4dXZNsrWjqoBPEl0Q="
+        },
+        "new-york-variable-regular-italic": {
+          "file": "NewYorkItalic.ttf",
+          "hash": "sha256-rcNWsSuf2QSA7EbxLq8J1GBZbKPTM0LDJ0nxpsChZPo="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-arabic": {
+    "sf-arabic-rounded-variable": {
+      "family": "SF Arabic Rounded",
+      "fonts": {
+        "sf-arabic-rounded-variable-regular": {
+          "file": "SF-Arabic-Rounded.ttf",
+          "hash": "sha256-dpUWbwW7MUsCssR7lp1WjuggaTBklbtn25mIYs+pJOs="
+        }
+      },
+      "variable": true
+    },
+    "sf-arabic-variable": {
+      "family": "SF Arabic",
+      "fonts": {
+        "sf-arabic-variable-regular": {
+          "file": "SF-Arabic.ttf",
+          "hash": "sha256-bZlEMizZ36HBueT/oeclOHAi6sNvoa3I05hjsB3yaR0="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-armenian": {
+    "sf-armenian-rounded-variable": {
+      "family": "SF Armenian Rounded",
+      "fonts": {
+        "sf-armenian-rounded-variable-regular": {
+          "file": "SF-Armenian-Rounded.ttf",
+          "hash": "sha256-3pMg74JFYkXCOJ9wfCgTRraQ473umb2vyhqasktvgQk="
+        }
+      },
+      "variable": true
+    },
+    "sf-armenian-variable": {
+      "family": "SF Armenian",
+      "fonts": {
+        "sf-armenian-variable-regular": {
+          "file": "SF-Armenian.ttf",
+          "hash": "sha256-EAnK5Sb5iWE27DW7OhrVKcha9n+4rya1x5f/gZCIbRU="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-compact": {
+    "sf-compact-display": {
+      "family": "SF Compact Display",
+      "fonts": {
+        "sf-compact-display-black": {
+          "file": "SF-Compact-Display-Black.otf",
+          "hash": "sha256-MKphzw66hBlcnUjpxf9etplZqjeJwv1xliKydkfDWUk="
+        },
+        "sf-compact-display-bold": {
+          "file": "SF-Compact-Display-Bold.otf",
+          "hash": "sha256-Kf9f+afeUEhkVs0cohrKqvgOLHpS5l8cm6i8AEC48NI="
+        },
+        "sf-compact-display-heavy": {
+          "file": "SF-Compact-Display-Heavy.otf",
+          "hash": "sha256-JQ2Ykmn3m6vBOs+TdzRQZ8435Zt521XlE6NSFeaMy6Q="
+        },
+        "sf-compact-display-light": {
+          "file": "SF-Compact-Display-Light.otf",
+          "hash": "sha256-kVJWr8dEb4CWYWg324rz4TaODG3cAL4Ba5U3zdUU1ds="
+        },
+        "sf-compact-display-medium": {
+          "file": "SF-Compact-Display-Medium.otf",
+          "hash": "sha256-pnzR7hQFRW8Rj+fow94RHbRG3Y6DxRtgoqVOyyM079o="
+        },
+        "sf-compact-display-regular": {
+          "file": "SF-Compact-Display-Regular.otf",
+          "hash": "sha256-xiBPM0qjpMjgEYAHND5gw0O8b2dGIQ4v7Kb937VXpxw="
+        },
+        "sf-compact-display-semibold": {
+          "file": "SF-Compact-Display-Semibold.otf",
+          "hash": "sha256-fRrNzsR69UjeUqVO3I2MPiCsW1htqEzKhKhBcmj57wU="
+        },
+        "sf-compact-display-thin": {
+          "file": "SF-Compact-Display-Thin.otf",
+          "hash": "sha256-N+ekjY1SbQwDUGjPXj9yMgsCvJRszFZ417lQhW4fBmI="
+        },
+        "sf-compact-display-ultralight": {
+          "file": "SF-Compact-Display-Ultralight.otf",
+          "hash": "sha256-hhOuBGjKXA+LdahMzJwEl2h1DCTrjzXcm0HFgcHHwx0="
+        }
+      }
+    },
+    "sf-compact-rounded": {
+      "family": "SF Compact Rounded",
+      "fonts": {
+        "sf-compact-rounded-black": {
+          "file": "SF-Compact-Rounded-Black.otf",
+          "hash": "sha256-04glvRfNyfzHtWMJaHjE7EJVc66XlrK+vU/bvSz1vlI="
+        },
+        "sf-compact-rounded-bold": {
+          "file": "SF-Compact-Rounded-Bold.otf",
+          "hash": "sha256-MiNzItf7eSX2vpGDwLnDon34PrvS0s+LRBo2pOvVqH0="
+        },
+        "sf-compact-rounded-heavy": {
+          "file": "SF-Compact-Rounded-Heavy.otf",
+          "hash": "sha256-PGMQYYQn4jfwQ0azZi4N14HMfygerLP5Pu7UrMyF0DU="
+        },
+        "sf-compact-rounded-light": {
+          "file": "SF-Compact-Rounded-Light.otf",
+          "hash": "sha256-PtwJbnbZYsC4XJA79J1jFZfPeXfD760AF6fgUt3yrSI="
+        },
+        "sf-compact-rounded-medium": {
+          "file": "SF-Compact-Rounded-Medium.otf",
+          "hash": "sha256-6ccP3oMfhFzyX61W/HNMjMg3MsCKx45r3jRfnRQFk8c="
+        },
+        "sf-compact-rounded-regular": {
+          "file": "SF-Compact-Rounded-Regular.otf",
+          "hash": "sha256-wsen9IGb8cErh9mTPQ5hG90v2tqRg4MGqeWWQNZ3KTs="
+        },
+        "sf-compact-rounded-semibold": {
+          "file": "SF-Compact-Rounded-Semibold.otf",
+          "hash": "sha256-CVKyaESfUgp5ZRb3+vJm7XI6G3k6VnhDHwJwPwjbNd8="
+        },
+        "sf-compact-rounded-thin": {
+          "file": "SF-Compact-Rounded-Thin.otf",
+          "hash": "sha256-gZnxLXnjvXAVqwRQ/0q6Z9slMlCQ/3T2thNNktCK2Ho="
+        },
+        "sf-compact-rounded-ultralight": {
+          "file": "SF-Compact-Rounded-Ultralight.otf",
+          "hash": "sha256-TBsCj0E4TIMhH8a5meqNHZUcRwcIhYleEYE/cFzFN6w="
+        }
+      }
+    },
+    "sf-compact-text": {
+      "family": "SF Compact Text",
+      "fonts": {
+        "sf-compact-text-black": {
+          "file": "SF-Compact-Text-Black.otf",
+          "hash": "sha256-q1TE8+JdvekBwQ3MoRgSqk4uoCqSoIiq6KV1Vx5an9k="
+        },
+        "sf-compact-text-black-italic": {
+          "file": "SF-Compact-Text-BlackItalic.otf",
+          "hash": "sha256-bbyhnTQXhzdUkt3fkdzN5Xd3MOciklKsj3xRthmdimk="
+        },
+        "sf-compact-text-bold": {
+          "file": "SF-Compact-Text-Bold.otf",
+          "hash": "sha256-98UcM4V4bh4SBQQw6aVKRLCZjt7VfxjVR/KWBShpDxw="
+        },
+        "sf-compact-text-bold-italic": {
+          "file": "SF-Compact-Text-BoldItalic.otf",
+          "hash": "sha256-u1o7N/yPasu5LgaTITExSe2kn6hoc+kefDYRnvdicBs="
+        },
+        "sf-compact-text-heavy": {
+          "file": "SF-Compact-Text-Heavy.otf",
+          "hash": "sha256-9wJlVkEEqkdWqoKce8bo0tFfn5GhXBwQf1EVj9nOKZw="
+        },
+        "sf-compact-text-heavy-italic": {
+          "file": "SF-Compact-Text-HeavyItalic.otf",
+          "hash": "sha256-MaLjPRnTwGh5/leKKroVrd+YTDpsufvjSia9TJdhsaQ="
+        },
+        "sf-compact-text-italic": {
+          "file": "SF-Compact-Text-RegularItalic.otf",
+          "hash": "sha256-bk5TFtKykfM+8d6WdAhdsCeuPmSEEC/ACpUMmj+u0dE="
+        },
+        "sf-compact-text-light": {
+          "file": "SF-Compact-Text-Light.otf",
+          "hash": "sha256-9zTnzbFtbEs3uX4ef5iPWhEw6m1M+H5ea986xT2LiB4="
+        },
+        "sf-compact-text-light-italic": {
+          "file": "SF-Compact-Text-LightItalic.otf",
+          "hash": "sha256-kDZDOg/9qeMmSaLoH1bIQgQNL6mY1iB/9NhY6+AbEq8="
+        },
+        "sf-compact-text-medium": {
+          "file": "SF-Compact-Text-Medium.otf",
+          "hash": "sha256-q0/p2Tje5Erw1lgpifPdeihGiYmnc6FPm2raYcOmGoo="
+        },
+        "sf-compact-text-medium-italic": {
+          "file": "SF-Compact-Text-MediumItalic.otf",
+          "hash": "sha256-rsiyzeszCmO3flcmECZO7mMagxtUyVVJRATk+Dki6wc="
+        },
+        "sf-compact-text-regular": {
+          "file": "SF-Compact-Text-Regular.otf",
+          "hash": "sha256-Pcob/TOYEcXDbfTUnbkLF3zaa5+jTfFuvIpCUWZJDKc="
+        },
+        "sf-compact-text-semibold": {
+          "file": "SF-Compact-Text-Semibold.otf",
+          "hash": "sha256-jr8HvR71wuIgLHBwbTOsewJ6UCHJWxsHIb7miO1kSng="
+        },
+        "sf-compact-text-semibold-italic": {
+          "file": "SF-Compact-Text-SemiboldItalic.otf",
+          "hash": "sha256-eGwRykyy+ZJm6OhDe0ggTNWZPZ1sNxcwQJucjJkUqwE="
+        },
+        "sf-compact-text-thin": {
+          "file": "SF-Compact-Text-Thin.otf",
+          "hash": "sha256-cRZJwIrcV95m+EvLTr1vEQdkkr1YZovQ0+eg+XFSeOk="
+        },
+        "sf-compact-text-thin-italic": {
+          "file": "SF-Compact-Text-ThinItalic.otf",
+          "hash": "sha256-mnao7jhVrNjiQg9iqQE8Ux8b53IIeUiepCboOKB6ZS0="
+        },
+        "sf-compact-text-ultralight": {
+          "file": "SF-Compact-Text-Ultralight.otf",
+          "hash": "sha256-ADpyAD50kiA6g9triDd27je/8Up3txm3iscMfcucwCU="
+        },
+        "sf-compact-text-ultralight-italic": {
+          "file": "SF-Compact-Text-UltralightItalic.otf",
+          "hash": "sha256-1HZ3RrUfsWi1sNHg70fRDoYHCEKglCAiQUPGVt9V0Rk="
+        }
+      }
+    },
+    "sf-compact-variable": {
+      "family": "SF Compact",
+      "fonts": {
+        "sf-compact-variable-black": {
+          "file": "SF-Compact.ttf",
+          "hash": "sha256-V76Lf392qmtCeQzJ+Awys93oAEE5vT5R1iTTW+dytQo="
+        },
+        "sf-compact-variable-black-italic": {
+          "file": "SF-Compact-Italic.ttf",
+          "hash": "sha256-PEZYoRpV0q5x6rENTTroOxq5DrLQEQM088S4lEq89PE="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-georgian": {
+    "sf-georgian-rounded-variable": {
+      "family": "SF Georgian Rounded",
+      "fonts": {
+        "sf-georgian-rounded-variable-regular": {
+          "file": "SF-Georgian-Rounded.ttf",
+          "hash": "sha256-kGuo73XIQpPhmce4E+3VKuER3fbfNJYY/mHh6FWqclI="
+        }
+      },
+      "variable": true
+    },
+    "sf-georgian-variable": {
+      "family": "SF Georgian",
+      "fonts": {
+        "sf-georgian-variable-regular": {
+          "file": "SF-Georgian.ttf",
+          "hash": "sha256-7WhIk2tiqM0ALj3rV2kjRNQNk2vg/04aExc25oxuwNo="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-hebrew": {
+    "sf-hebrew-rounded-variable": {
+      "family": "SF Hebrew Rounded",
+      "fonts": {
+        "sf-hebrew-rounded-variable-regular": {
+          "file": "SF-Hebrew-Rounded.ttf",
+          "hash": "sha256-btuWC+ayk2k9yl+mWpXdiTmU8Qe1ZBLuWP9rwo1Zk4Q="
+        }
+      },
+      "variable": true
+    },
+    "sf-hebrew-variable": {
+      "family": "SF Hebrew",
+      "fonts": {
+        "sf-hebrew-variable-regular": {
+          "file": "SF-Hebrew.ttf",
+          "hash": "sha256-2JOE9ouj1DzvEqrAWBtCgWMPpdPvZdfTXnsKmeMXMU0="
+        }
+      },
+      "variable": true
+    }
+  },
+  "sf-mono": {
+    "sf-mono": {
+      "family": "SF Mono",
+      "fonts": {
+        "sf-mono-bold": {
+          "file": "SF-Mono-Bold.otf",
+          "hash": "sha256-iLpBRnvqXD8pJztrL2MKlaoDWJU23lTvQaxNslDWoKM="
+        },
+        "sf-mono-bold-italic": {
+          "file": "SF-Mono-BoldItalic.otf",
+          "hash": "sha256-4Xf/5tOif1E7VP6kGm52xsPUsxoV2YKoS9wbQZcsCTw="
+        },
+        "sf-mono-heavy": {
+          "file": "SF-Mono-Heavy.otf",
+          "hash": "sha256-EvcOZB1kYl9v8G7m5hiVJ9aTGRiqaxe84JwkHgoseOg="
+        },
+        "sf-mono-heavy-italic": {
+          "file": "SF-Mono-HeavyItalic.otf",
+          "hash": "sha256-pRTtZDo0cR6OX3RSSNwvtEK0GHT4i6Bi5TOMwDT9gy4="
+        },
+        "sf-mono-light": {
+          "file": "SF-Mono-Light.otf",
+          "hash": "sha256-R+JGmnQ5IJrjYRzHmHecIcnJjKEkAiyJdvfUqoJVhDE="
+        },
+        "sf-mono-light-italic": {
+          "file": "SF-Mono-LightItalic.otf",
+          "hash": "sha256-w/ZHe+QAN9Wa5zwW3MWSdo4JeIzJt6MdU5E67JLagvc="
+        },
+        "sf-mono-medium": {
+          "file": "SF-Mono-Medium.otf",
+          "hash": "sha256-8YJuiQz6idpaPQkIoK5vEGVvr+F3tN40MX1aQy/6jok="
+        },
+        "sf-mono-medium-italic": {
+          "file": "SF-Mono-MediumItalic.otf",
+          "hash": "sha256-OwIqGil/GskY4cb+CLYDUuMk5l3lNUnawEvwIgdyzC4="
+        },
+        "sf-mono-regular": {
+          "file": "SF-Mono-Regular.otf",
+          "hash": "sha256-1xhic4Sakis+r7vdgonR5wiix/eJPskJYdOCNTyHLUk="
+        },
+        "sf-mono-regular-italic": {
+          "file": "SF-Mono-RegularItalic.otf",
+          "hash": "sha256-n+UXbjGhupumheo8P6uX92xRV0gpuwbyq0fFYaVdvsw="
+        },
+        "sf-mono-semibold": {
+          "file": "SF-Mono-Semibold.otf",
+          "hash": "sha256-7Vx5NMEC04Ls7jQGGXrTx0+9G6lp2Dhpiwt0qA6iAhs="
+        },
+        "sf-mono-semibold-italic": {
+          "file": "SF-Mono-SemiboldItalic.otf",
+          "hash": "sha256-XLLendvfQfq6Z9BMdvmE21QNBQabQcDyu1bVkh+CvIE="
+        }
+      }
+    }
+  },
+  "sf-pro": {
+    "sf-pro-display": {
+      "family": "SF Pro Display",
+      "fonts": {
+        "sf-pro-display-black": {
+          "file": "SF-Pro-Display-Black.otf",
+          "hash": "sha256-Ak10S+jGX6ADeRik0I59to6785cxTcUBM0cVmGgW9q0="
+        },
+        "sf-pro-display-black-italic": {
+          "file": "SF-Pro-Display-BlackItalic.otf",
+          "hash": "sha256-ItXxNEcHumWiGDIdvWAxJstjufOfkAkIow4vJCAc+TQ="
+        },
+        "sf-pro-display-bold": {
+          "file": "SF-Pro-Display-Bold.otf",
+          "hash": "sha256-c0f9HuCBsdijkG+PNiEOcRZF0NqpNPkKt3kEWIMfu7Q="
+        },
+        "sf-pro-display-bold-italic": {
+          "file": "SF-Pro-Display-BoldItalic.otf",
+          "hash": "sha256-cYCXpD13XPiPpU5TLe5/xcibTGT+2qhH9HBaR+78rEQ="
+        },
+        "sf-pro-display-heavy": {
+          "file": "SF-Pro-Display-Heavy.otf",
+          "hash": "sha256-MzH3qVT4/xgRIERc0TfTAL3L1OZe6WSjXbMmc7JfvIw="
+        },
+        "sf-pro-display-heavy-italic": {
+          "file": "SF-Pro-Display-HeavyItalic.otf",
+          "hash": "sha256-7Iizia4+fSrimKltdCKm2de0Fm9I8uTZ+M/YXz8WuhU="
+        },
+        "sf-pro-display-light": {
+          "file": "SF-Pro-Display-Light.otf",
+          "hash": "sha256-L10SJ6d2h1tzyheGhr9s4ToOeiqNzYJdROcj3BsBjWY="
+        },
+        "sf-pro-display-light-italic": {
+          "file": "SF-Pro-Display-LightItalic.otf",
+          "hash": "sha256-m66SQSLASz10m3KSfOxdP/OPqz3F7fJCa4SBdpYHgiw="
+        },
+        "sf-pro-display-medium": {
+          "file": "SF-Pro-Display-Medium.otf",
+          "hash": "sha256-ay0HA7zby3T8Hvtn+i4vxSpifkJtZtXu8WXah+SIy0k="
+        },
+        "sf-pro-display-medium-italic": {
+          "file": "SF-Pro-Display-MediumItalic.otf",
+          "hash": "sha256-ko9wwACCBYAzjZmoZuT8vogwxnS6lnjkqQjjpU0Z4aA="
+        },
+        "sf-pro-display-regular": {
+          "file": "SF-Pro-Display-Regular.otf",
+          "hash": "sha256-VRssVx5crOJ6ENxBWGEC570a/iSG/wYP6006c/DK3+E="
+        },
+        "sf-pro-display-regular-italic": {
+          "file": "SF-Pro-Display-RegularItalic.otf",
+          "hash": "sha256-x0HDA0wAroqIZufbhaRVybY9bhI/3xEjPeEJxXW9N0s="
+        },
+        "sf-pro-display-semibold": {
+          "file": "SF-Pro-Display-Semibold.otf",
+          "hash": "sha256-EGl0Q+nCeYB8gdWNOEBbOjVHYdXbD5/JQ7MNtU6AmGA="
+        },
+        "sf-pro-display-semibold-italic": {
+          "file": "SF-Pro-Display-SemiboldItalic.otf",
+          "hash": "sha256-6xy8xOV5KYeEtQl/Xb9UELRUaeQjtn4wDmsjPPuZGvc="
+        },
+        "sf-pro-display-thin": {
+          "file": "SF-Pro-Display-Thin.otf",
+          "hash": "sha256-9c92SzR8CZwt6Nc1SJEuDRIw7a1/IxMB9LDm0bDGM08="
+        },
+        "sf-pro-display-thin-italic": {
+          "file": "SF-Pro-Display-ThinItalic.otf",
+          "hash": "sha256-G15aYGssmMkIypIEi/qvZcWCIbPbWS+5u7ZOhWds8kk="
+        },
+        "sf-pro-display-ultralight": {
+          "file": "SF-Pro-Display-Ultralight.otf",
+          "hash": "sha256-miKp5rNq+O04ck2iifpszoqU4665eo2dsafxw16k0sY="
+        },
+        "sf-pro-display-ultralight-italic": {
+          "file": "SF-Pro-Display-UltralightItalic.otf",
+          "hash": "sha256-wRvKQCmUygQILJnyZJ/LfDs6sp6hg9Y7rCAQl1V85fk="
+        }
+      }
+    },
+    "sf-pro-rounded": {
+      "family": "SF Pro Rounded",
+      "fonts": {
+        "sf-pro-rounded-black": {
+          "file": "SF-Pro-Rounded-Black.otf",
+          "hash": "sha256-kNJeehcF/IV+WnS/7uo9Ld6tLtBRzElIAWtAsinAmE0="
+        },
+        "sf-pro-rounded-bold": {
+          "file": "SF-Pro-Rounded-Bold.otf",
+          "hash": "sha256-+vScUIjOQF8Vc76j5TFc1RrMoF2szUjHKG5VXmPa/9Q="
+        },
+        "sf-pro-rounded-heavy": {
+          "file": "SF-Pro-Rounded-Heavy.otf",
+          "hash": "sha256-JBjcjktwNbSwcI19eOqMVEoM6HNH6XpNOEj4soTys14="
+        },
+        "sf-pro-rounded-light": {
+          "file": "SF-Pro-Rounded-Light.otf",
+          "hash": "sha256-/eY1DkrQRSWg28Hchn5MryH1KENim9/F20066W8CszE="
+        },
+        "sf-pro-rounded-medium": {
+          "file": "SF-Pro-Rounded-Medium.otf",
+          "hash": "sha256-GjkTBaPPSW8H7YwkVsR50wtPbnnGF1olMZUjNuRV6A0="
+        },
+        "sf-pro-rounded-regular": {
+          "file": "SF-Pro-Rounded-Regular.otf",
+          "hash": "sha256-35EcSoOEH/SqYib/tgiW5y46I9ukbA6YYJNlNkK3QxM="
+        },
+        "sf-pro-rounded-semibold": {
+          "file": "SF-Pro-Rounded-Semibold.otf",
+          "hash": "sha256-+DN0k5ElwaDB91G0e2sjvFhKP4d5Kxlr50VVGqdgxSc="
+        },
+        "sf-pro-rounded-thin": {
+          "file": "SF-Pro-Rounded-Thin.otf",
+          "hash": "sha256-u31VtzFB7TyNjBRcwk/qrOcCtk6mrEgrGmvBzn5YEUg="
+        },
+        "sf-pro-rounded-ultralight": {
+          "file": "SF-Pro-Rounded-Ultralight.otf",
+          "hash": "sha256-G9ux5LbNe6JxwiZvQBQn1p4+bELMrJWrZytR5lUhcWE="
+        }
+      }
+    },
+    "sf-pro-text": {
+      "family": "SF Pro Text",
+      "fonts": {
+        "sf-pro-text-black": {
+          "file": "SF-Pro-Text-Black.otf",
+          "hash": "sha256-URyyCs2CXupNXtwMTnR1ZV+OypMPjluocVW9WVODjYM="
+        },
+        "sf-pro-text-black-italic": {
+          "file": "SF-Pro-Text-BlackItalic.otf",
+          "hash": "sha256-EjIxkX2IqvYwcWRW2jiemFiFTma4i4Ipis8GwBCY5rg="
+        },
+        "sf-pro-text-bold": {
+          "file": "SF-Pro-Text-Bold.otf",
+          "hash": "sha256-jOTwkDBsZQ1AXNeE8q6246Pu3YPE7gA9WyPx2QrwzgQ="
+        },
+        "sf-pro-text-bold-italic": {
+          "file": "SF-Pro-Text-BoldItalic.otf",
+          "hash": "sha256-NqP1Fwy0iZik2g+qjdqZt+q8igFcCRxNBpQJYcmHAGE="
+        },
+        "sf-pro-text-heavy": {
+          "file": "SF-Pro-Text-Heavy.otf",
+          "hash": "sha256-7Y2bemlVTE4X4t+wZdpfxp6eTyXO8lEbod7JBh1yWe8="
+        },
+        "sf-pro-text-heavy-italic": {
+          "file": "SF-Pro-Text-HeavyItalic.otf",
+          "hash": "sha256-caE0FyJaWSHhu2hehZQ4MOavfZurVEGLWgR/vIxl2Hg="
+        },
+        "sf-pro-text-light": {
+          "file": "SF-Pro-Text-Light.otf",
+          "hash": "sha256-9WIvaFr1467Xw2dfNhC7iU1nT6QxU5Fb7mvDiJhcU9c="
+        },
+        "sf-pro-text-light-italic": {
+          "file": "SF-Pro-Text-LightItalic.otf",
+          "hash": "sha256-mlvIRQ8k8PpQL8fWKRAN67uH7mEXOWBXkLZ0zeVwJlE="
+        },
+        "sf-pro-text-medium": {
+          "file": "SF-Pro-Text-Medium.otf",
+          "hash": "sha256-ilMMLQkUZ/wbqwDe3nW3CCRUK6qAPKfDASuVx7a1Hy8="
+        },
+        "sf-pro-text-medium-italic": {
+          "file": "SF-Pro-Text-MediumItalic.otf",
+          "hash": "sha256-iLjYi5JF2mkXJMOhDH62kWP96R61Wn/hZ15OpTxjcyo="
+        },
+        "sf-pro-text-regular": {
+          "file": "SF-Pro-Text-Regular.otf",
+          "hash": "sha256-RbBAH22/gDxcA4OidqDTrOJCYj8g6DwF9odMT9jH+Mo="
+        },
+        "sf-pro-text-regular-italic": {
+          "file": "SF-Pro-Text-RegularItalic.otf",
+          "hash": "sha256-KGYLo3jvch4UGuqNRAjyfIe6AKodIowEPwZLPqHhIQc="
+        },
+        "sf-pro-text-semibold": {
+          "file": "SF-Pro-Text-Semibold.otf",
+          "hash": "sha256-n/D9RFGW18IABFbqNbPk09v2Pnh/SAhXHVdTQ9E1+3s="
+        },
+        "sf-pro-text-semibold-italic": {
+          "file": "SF-Pro-Text-SemiboldItalic.otf",
+          "hash": "sha256-0CuIPxyWAlPChmnwMjBQzftN6OMPDFspd10MhvvACxg="
+        },
+        "sf-pro-text-thin": {
+          "file": "SF-Pro-Text-Thin.otf",
+          "hash": "sha256-3XgO45XzFIwnc8ZZohxonN5amVDVF2l8Kd7nHET4tOQ="
+        },
+        "sf-pro-text-thin-italic": {
+          "file": "SF-Pro-Text-ThinItalic.otf",
+          "hash": "sha256-lPfJVxsb1+5Q904JzOYSnzkyxTwQWxjdmLV3BB+qWAo="
+        },
+        "sf-pro-text-ultralight": {
+          "file": "SF-Pro-Text-Ultralight.otf",
+          "hash": "sha256-WmqPnWyKc+lYrUcXBmfxUjblyCsPqKWs9+roeLZwwyI="
+        },
+        "sf-pro-text-ultralight-italic": {
+          "file": "SF-Pro-Text-UltralightItalic.otf",
+          "hash": "sha256-XVRpXPbkp7TsOdhD/2ynCUA9TSAWttq6Ugt7KmF2qQ0="
+        }
+      }
+    },
+    "sf-pro-variable": {
+      "family": "SF Pro",
+      "fonts": {
+        "sf-pro-variable-regular": {
+          "file": "SF-Pro.ttf",
+          "hash": "sha256-7D0ZlmOYgL1mAAvW/KZv0OMetRIP7FTKGXCyHNWjUDE="
+        },
+        "sf-pro-variable-regular-italic": {
+          "file": "SF-Pro-Italic.ttf",
+          "hash": "sha256-YovsG6GDDhuhSlArudqEQ0fv4CPR7a/XfaEYprMPQTM="
+        }
+      },
+      "variable": true
+    }
+  }
+}

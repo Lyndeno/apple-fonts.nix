@@ -18,6 +18,25 @@ nixpkgs.overlays = [ apple-fonts.overlays.default ];
 # pkgs.sf-pro, pkgs.sf-mono-nerd, pkgs.ny, etc.
 ```
 
+## PACKAGES
+
+Each font family is its own package, so you only build what you use:
+
+- `sf-pro-display`, `sf-pro-text`, `sf-pro-rounded`, `new-york-small`, `sf-mono`, ...
+- Variable TrueType families are suffixed with `-variable`, e.g. `sf-pro-variable`.
+- Append `-nerd` for the nerd font patched variant, e.g. `sf-pro-display-nerd`.
+- `passthru.fontFamily` holds the fontconfig family name, e.g. `pkgs.sf-pro-display-nerd.fontFamily` is `"SFProDisplay Nerd Font"`.
+
+The original per-DMG packages (`sf-pro`, `sf-pro-nerd`, `ny`, ...) are still provided and combine all of their families.
+
+Individual fonts are packages too (under `pkgs.apple-fonts` with the overlay), e.g. `sf-pro-display-bold-nerd`.
+
+The available families and fonts are listed in `fonts.lock.json`. After updating the font inputs, regenerate it with:
+
+```sh
+nix build .#fonts-lock && install -m644 result fonts.lock.json
+```
+
 ## CONFIGURATION EXAMPLE
 
 ```nix
