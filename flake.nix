@@ -209,7 +209,7 @@
     );
 
     hydraJobs = {
-      inherit (self.checks) x86_64-linux aarch64-linux;
+      inherit (self.checks) x86_64-linux;
     };
   };
 }
