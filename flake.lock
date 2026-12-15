@@ -114,7 +114,7 @@
     "sf-compact": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-j4RtVtOB+bBOoNbIPSqqAmtU81heHNO2F1M6NAPjXuI=",
+        "narHash": "sha256-qnoFLrn5ubq5b1JarFdCOnVb3MFaiRrTYdDQVMMtj8E=",
         "type": "file",
         "url": "https://devimages-cdn.apple.com/design/resources/download/SF-Compact.dmg"
       },
@@ -162,7 +162,7 @@
     "sf-pro": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-1eV11pioXbyUc4RNHVStpTgWlGo+a0RfZf3G78xt6PU=",
+        "narHash": "sha256-S/5muUEhuiLvptSy4Q47zdX5n0Pk8VRUYotoRFbTKk0=",
         "type": "file",
         "url": "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg"
       },
